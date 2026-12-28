@@ -65,6 +65,9 @@ export default async (req: Request) => {
       },
     });
     const data = await r.json().catch(() => ({}));
+    // 401: the token expired (fine-grained tokens do) or was revoked. 403/404: it can't write to this repo.
+    if (r.status === 401) throw new Error('GitHub refused the token (401). It has probably expired: make a new fine-grained token with Contents: Read and write on this repository, put it in Netlify as GITHUB_TOKEN, and redeploy');
+    if (r.status === 403 || r.status === 404) throw new Error(`GitHub ${r.status}: the token can't write to ${repo}. Check that it has Contents: Read and write on this repository`);
     if (!r.ok) throw new Error(`GitHub ${r.status}: ${data.message || r.statusText}`);
     return data;
   };

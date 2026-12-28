@@ -91,3 +91,10 @@ test('publish accepts the news files in the right shape only', async () => {
   assert.equal((await publish(post({ files: { 'news-feeds.json': null } }))).status, 400);
   assert.equal(calls.length, 0);
 });
+
+test('publish explains an expired GitHub token', async () => {
+  globalThis.fetch = (async () => new Response(JSON.stringify({ message: 'Bad credentials' }), { status: 401 })) as typeof fetch;
+  const r = await publish(post({ files: { 'contests/1999.json': JSON.stringify({ year: 1999, entries: [] }) } }));
+  assert.equal(r.status, 502); // the CMS login itself was fine
+  assert.match((await r.json()).error, /expired.*GITHUB_TOKEN/);
+});
