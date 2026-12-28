@@ -17,7 +17,11 @@
       "total": 14,
       "oddsRank": null,
       "status": "A",
-      "runningOrder": 1
+      "runningOrder": 1,
+      "video": {
+        "live": "hQwiQj5Dyj8",
+        "liveTitle": "Amandine Bourgeois - L'enfer Et Moi (LIVE) | France 🇫🇷 | Grand Final | Eurovision 2013"
+      }
     },
     {
       "country": "lt",
@@ -29,7 +33,11 @@
       "total": 17,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 2
+      "runningOrder": 2,
+      "video": {
+        "live": "0VLhnzk_dAs",
+        "liveTitle": "Andrius Pojavis - Something (Lithuania) - LIVE - 2013 Grand Final"
+      }
     },
     {
       "country": "md",
@@ -41,7 +49,13 @@
       "total": 71,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 3
+      "runningOrder": 3,
+      "video": {
+        "live": "xckgLUv73Jc",
+        "liveTitle": "Aliona Moon - O Mie (LIVE) | Moldova 🇲🇩 | Grand Final | Eurovision 2013",
+        "mv": "nkbEkuk2TKM",
+        "mvTitle": "Aliona Moon - O Mie (Moldova) 2013 Eurovision Song Contest Official Video"
+      }
     },
     {
       "country": "fi",
@@ -53,7 +67,11 @@
       "total": 13,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 4
+      "runningOrder": 4,
+      "video": {
+        "live": "dlBXOveVh7c",
+        "liveTitle": "Krista Siegfrids - Marry Me (LIVE) | Finland 🇫🇮 | Grand Final | Eurovision 2013"
+      }
     },
     {
       "country": "es",
@@ -65,7 +83,11 @@
       "total": 8,
       "oddsRank": null,
       "status": "A",
-      "runningOrder": 5
+      "runningOrder": 5,
+      "video": {
+        "live": "5o_DnM_ANF8",
+        "liveTitle": "ESDM - Contigo Hasta El Final (LIVE) | Spain 🇪🇸 | Grand Final | Eurovision 2013"
+      }
     },
     {
       "country": "be",
@@ -77,7 +99,11 @@
       "total": 71,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 6
+      "runningOrder": 6,
+      "video": {
+        "live": "dCl7OUFNSCA",
+        "liveTitle": "Roberto Bellarosa - Love Kills (LIVE) | Belgium 🇧🇪 | Grand Final | Eurovision 2013"
+      }
     },
     {
       "country": "ee",
@@ -89,7 +115,11 @@
       "total": 19,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 7
+      "runningOrder": 7,
+      "video": {
+        "live": "Ooo6GvZNLhI",
+        "liveTitle": "Birgit - Et Uus Saaks Alguse (LIVE) | Estonia 🇪🇪 | Grand Final | Eurovision 2013"
+      }
     },
     {
       "country": "by",
@@ -101,7 +131,13 @@
       "total": 48,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 8
+      "runningOrder": 8,
+      "video": {
+        "live": "XKewBfUE2Mg",
+        "liveTitle": "Alyona Lanskaya - Solayoh (LIVE) | Belarus 🇧🇾 | Grand Final | Eurovision 2013",
+        "mv": "N4S4m9R-ffA",
+        "mvTitle": "Alyona Lanskaya - Solayoh (Belarus) 2013 Eurovision Song Contest Official Video"
+      }
     },
     {
       "country": "mt",
@@ -113,7 +149,13 @@
       "total": 120,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 9
+      "runningOrder": 9,
+      "video": {
+        "live": "VK4TvZeL6c0",
+        "liveTitle": "Gianluca - Tomorrow (LIVE) | Malta 🇲🇹 | Grand Final | Eurovision 2013",
+        "mv": "8WmJXIR9xtw",
+        "mvTitle": "Gianluca Bezzina - Tomorrow (Malta) 2013 Eurovision Song Contest Official Video"
+      }
     },
     {
       "country": "ru",
@@ -125,7 +167,13 @@
       "total": 174,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 10
+      "runningOrder": 10,
+      "video": {
+        "live": "wHNwk3Oez8U",
+        "liveTitle": "Dina Garipova - What If (Russia) - LIVE - 2013 Grand Final",
+        "mv": "1VwzdeRNjtA",
+        "mvTitle": "Dina Garipova - What If (Russia) 2013 Eurovision Song Contest Official Video"
+      }
     },
     {
       "country": "de",
@@ -137,7 +185,11 @@
       "total": 18,
       "oddsRank": null,
       "status": "A",
-      "runningOrder": 11
+      "runningOrder": 11,
+      "video": {
+        "live": "3HYTd7WDCPg",
+        "liveTitle": "Cascada - Glorious (LIVE) | Germany 🇩🇪 | Grand Final | Eurovision 2013"
+      }
     },
     {
       "country": "am",
@@ -149,7 +201,13 @@
       "total": 41,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 12
+      "runningOrder": 12,
+      "video": {
+        "live": "UGOSZ7Uufno",
+        "liveTitle": "Dorians - Lonely Planet (Armenia) - LIVE - 2013 Grand Final",
+        "mv": "JSs03Sp-4ME",
+        "mvTitle": "Dorians - Lonely Planet (Armenia) 2013 Eurovision Song Contest Official Video"
+      }
     },
     {
       "country": "nl",
@@ -161,7 +219,11 @@
       "total": 114,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 13
+      "runningOrder": 13,
+      "video": {
+        "live": "n5iazXvMw5o",
+        "liveTitle": "Anouk - Birds (LIVE) | Netherlands 🇳🇱 | Grand Final | Eurovision 2013"
+      }
     },
     {
       "country": "ro",
@@ -173,7 +235,13 @@
       "total": 65,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 14
+      "runningOrder": 14,
+      "video": {
+        "live": "VgHWFiavqjA",
+        "liveTitle": "Cezar - It's My Life (Romania) - LIVE - 2013 Grand Final",
+        "mv": "3tKihkMBmLs",
+        "mvTitle": "Cezar - It's My Life (Romania) Official Video"
+      }
     },
     {
       "country": "gb",
@@ -185,7 +253,13 @@
       "total": 23,
       "oddsRank": null,
       "status": "A",
-      "runningOrder": 15
+      "runningOrder": 15,
+      "video": {
+        "live": "-agn-ERgTXA",
+        "liveTitle": "Bonnie Tyler - Believe In Me (LIVE) | United Kingdom 🇬🇧 | Grand Final | Eurovision 2013",
+        "mv": "HALTU11QE6g",
+        "mvTitle": "Bonnie Tyler - Believe In Me (United Kingdom) 2013 Eurovision Song Contest Official Video"
+      }
     },
     {
       "country": "se",
@@ -197,7 +271,11 @@
       "total": 62,
       "oddsRank": null,
       "status": "A",
-      "runningOrder": 16
+      "runningOrder": 16,
+      "video": {
+        "live": "vtjdTPnCcu0",
+        "liveTitle": "Robin Stjernberg - You (LIVE) | Sweden 🇸🇪 | Grand Final | Eurovision 2013"
+      }
     },
     {
       "country": "hu",
@@ -209,7 +287,13 @@
       "total": 84,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 17
+      "runningOrder": 17,
+      "video": {
+        "live": "rOimfHq76xk",
+        "liveTitle": "ByeAlex - Kedvesem (Zoohacker Remix) (LIVE) | Hungary 🇭🇺 | Grand Final | Eurovision 2013",
+        "mv": "UmjsIhihJMY",
+        "mvTitle": "ByeAlex - Kedvesem (Zoohacker Remix) (Hungary) 2013 Eurovision Song Contest Official Video"
+      }
     },
     {
       "country": "dk",
@@ -221,7 +305,13 @@
       "total": 281,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 18
+      "runningOrder": 18,
+      "video": {
+        "live": "p3f9v8ebuD4",
+        "liveTitle": "Emmelie de Forest - Only Teardrops (Denmark) - LIVE - 2013 Grand Final",
+        "mv": "k59E7T0H-Us",
+        "mvTitle": "Emmelie de Forest - Only Teardrops - Denmark 🇩🇰 - Official Music Video - Eurovision 2013"
+      }
     },
     {
       "country": "is",
@@ -233,7 +323,13 @@
       "total": 47,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 19
+      "runningOrder": 19,
+      "video": {
+        "live": "GzE88IYzXLI",
+        "liveTitle": "Eythor Ingi - Ég Á Líf (LIVE) | Iceland 🇮🇸 | Grand Final | Eurovision 2013",
+        "mv": "PtunhyMW1hM",
+        "mvTitle": "Eyþór Ingi Gunnlaugsson - Ég á Líf (Iceland) 2013 Eurovision Song Contest Official Video"
+      }
     },
     {
       "country": "az",
@@ -245,7 +341,11 @@
       "total": 234,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 20
+      "runningOrder": 20,
+      "video": {
+        "live": "iN3d_V7KVLE",
+        "liveTitle": "Farid Mammadov - Hold Me (Azerbaijan) - LIVE - 2013 Grand Final"
+      }
     },
     {
       "country": "gr",
@@ -257,7 +357,11 @@
       "total": 152,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 21
+      "runningOrder": 21,
+      "video": {
+        "live": "_AfrOZersNk",
+        "liveTitle": "Koza Mostra feat. Agathon Iakovidis - Alcohol Is Free (Greece) - LIVE - 2013 Grand Final"
+      }
     },
     {
       "country": "ua",
@@ -269,7 +373,11 @@
       "total": 214,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 22
+      "runningOrder": 22,
+      "video": {
+        "live": "BMxpv8naRd8",
+        "liveTitle": "Zlata Ognevich - Gravity (LIVE) | Ukraine 🇺🇦 | Grand Final | Eurovision 2013"
+      }
     },
     {
       "country": "it",
@@ -281,7 +389,13 @@
       "total": 126,
       "oddsRank": null,
       "status": "A",
-      "runningOrder": 23
+      "runningOrder": 23,
+      "video": {
+        "live": "S8oaxDV1q6o",
+        "liveTitle": "Marco Mengoni - L'Essenziale (LIVE) | Italy 🇮🇹 | Grand Final | Eurovision 2013",
+        "mv": "X2C-ePvHfAs",
+        "mvTitle": "Marco Mengoni - L'Essenziale (Italy) 2013 Eurovision Song Contest Official Video"
+      }
     },
     {
       "country": "no",
@@ -293,7 +407,11 @@
       "total": 191,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 24
+      "runningOrder": 24,
+      "video": {
+        "live": "tc6a4EV63uM",
+        "liveTitle": "Margaret Berger - I Feed You My Love (LIVE) | Norway 🇳🇴 | Grand Final | Eurovision 2013"
+      }
     },
     {
       "country": "ge",
@@ -305,7 +423,11 @@
       "total": 50,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 25
+      "runningOrder": 25,
+      "video": {
+        "live": "-n3mwx0vQDE",
+        "liveTitle": "Nodi Tatishvili & Sophie Gelovani - Waterfall (Georgia) - LIVE - 2013 Grand Final"
+      }
     },
     {
       "country": "ie",
@@ -317,7 +439,11 @@
       "total": 5,
       "oddsRank": null,
       "status": "",
-      "runningOrder": 26
+      "runningOrder": 26,
+      "video": {
+        "live": "4tgtyl_5x5Y",
+        "liveTitle": "Ryan Dolan - Only Love Survives (LIVE) | Ireland 🇮🇪 | Grand Final | Eurovision 2013"
+      }
     },
     {
       "country": "at",
@@ -331,7 +457,11 @@
       "status": "SF1",
       "runningOrder": null,
       "semiPlace": 14,
-      "semiPoints": 27
+      "semiPoints": 27,
+      "video": {
+        "live": "gOJHi6JiKpY",
+        "liveTitle": "Natália Kelly - Shine (LIVE) | Austria 🇦🇹 | First Semi-Final | Eurovision 2013"
+      }
     },
     {
       "country": "si",
@@ -345,7 +475,11 @@
       "status": "SF1",
       "runningOrder": null,
       "semiPlace": 16,
-      "semiPoints": 8
+      "semiPoints": 8,
+      "video": {
+        "live": "I2_zGcuEuwU",
+        "liveTitle": "Hannah - Straight Into Love (LIVE) | Slovenia 🇸🇮 | First Semi-Final | Eurovision 2013"
+      }
     },
     {
       "country": "hr",
@@ -359,7 +493,13 @@
       "status": "SF1",
       "runningOrder": null,
       "semiPlace": 13,
-      "semiPoints": 38
+      "semiPoints": 38,
+      "video": {
+        "live": "FYm4sGd-qP0",
+        "liveTitle": "Klapa s Mora - Mižerja (LIVE) | Croatia 🇭🇷 | First Semi-Final | Eurovision 2013",
+        "mv": "qdESBf3UFQI",
+        "mvTitle": "Klapa s Mora - Mižerja (Croatia) 2013 Eurovision Song Contest Official Video"
+      }
     },
     {
       "country": "me",
@@ -373,7 +513,13 @@
       "status": "SF1",
       "runningOrder": null,
       "semiPlace": 12,
-      "semiPoints": 41
+      "semiPoints": 41,
+      "video": {
+        "live": "FR9rtB2ilZU",
+        "liveTitle": "Who See - Igranka (LIVE) | Montenegro 🇲🇪 | First Semi-Final | Eurovision 2013",
+        "mv": "8BmHI_57vJk",
+        "mvTitle": "Who See - Igranka (Montenegro) 2013 Eurovision Song Contest Official Video"
+      }
     },
     {
       "country": "cy",
@@ -387,7 +533,13 @@
       "status": "SF1",
       "runningOrder": null,
       "semiPlace": 15,
-      "semiPoints": 11
+      "semiPoints": 11,
+      "video": {
+        "live": "Ekx8mT-fR80",
+        "liveTitle": "Despina Olympiou - An Me Thimasai (LIVE) | Cyprus 🇨🇾 | First Semi-Final | Eurovision 2013",
+        "mv": "OEd1TsVBo9U",
+        "mvTitle": "Despina Olympiou - An Me Thimáse (Cyprus) 2013 Eurovision Song Contest Official Video"
+      }
     },
     {
       "country": "rs",
@@ -401,7 +553,11 @@
       "status": "SF1",
       "runningOrder": null,
       "semiPlace": 11,
-      "semiPoints": 46
+      "semiPoints": 46,
+      "video": {
+        "live": "DbAAFijZIxE",
+        "liveTitle": "Moje 3 - Ljubav Je Svuda (LIVE) | Serbia 🇷🇸 | First Semi-Final | Eurovision 2013"
+      }
     },
     {
       "country": "lv",
@@ -415,7 +571,13 @@
       "status": "SF2",
       "runningOrder": null,
       "semiPlace": 17,
-      "semiPoints": 13
+      "semiPoints": 13,
+      "video": {
+        "live": "xze_ilAXwWE",
+        "liveTitle": "PeR - Here We Go (LIVE) | Latvia 🇱🇻 | Second Semi-Final | Eurovision 2013",
+        "mv": "P4lwr-zMSnM",
+        "mvTitle": "PeR - Here We Go (Latvia) 2013 Eurovision Song Contest Official Video"
+      }
     },
     {
       "country": "sm",
@@ -429,7 +591,13 @@
       "status": "SF2",
       "runningOrder": null,
       "semiPlace": 11,
-      "semiPoints": 47
+      "semiPoints": 47,
+      "video": {
+        "live": "YirZIBi2vnY",
+        "liveTitle": "Valentina Monetta - Crisalide (Vola) (LIVE) | San Marino 🇸🇲 | Second Semi-Final | Eurovision 2013",
+        "mv": "xi8mZ2ejLcE",
+        "mvTitle": "Valentina Monetta - Crisalide (San Marino) 2013 Eurovision Song Contest Official Video"
+      }
     },
     {
       "country": "mk",
@@ -443,7 +611,13 @@
       "status": "SF2",
       "runningOrder": null,
       "semiPlace": 16,
-      "semiPoints": 28
+      "semiPoints": 28,
+      "video": {
+        "live": "Vi1VYsOUCsY",
+        "liveTitle": "Esma & Lozano - Pred Da Se Razdeni (F.Y.R. Macedonia) - LIVE - 2013 Semi-Final (2)",
+        "mv": "-LwGGo5ZfF8",
+        "mvTitle": "Esma & Lozano - Pred Da Se Razdeni (F.Y.R. Macedonia) 2013 Eurovision Song Contest Official Video"
+      }
     },
     {
       "country": "bg",
@@ -457,7 +631,11 @@
       "status": "SF2",
       "runningOrder": null,
       "semiPlace": 12,
-      "semiPoints": 45
+      "semiPoints": 45,
+      "video": {
+        "live": "Cb46Mhy_mCI",
+        "liveTitle": "Elitsa Todorova & Stoyan Yankulov - Samo Shampioni (LIVE) | Bulgaria 🇧🇬 | Eurovision 2013"
+      }
     },
     {
       "country": "il",
@@ -471,7 +649,13 @@
       "status": "SF2",
       "runningOrder": null,
       "semiPlace": 14,
-      "semiPoints": 40
+      "semiPoints": 40,
+      "video": {
+        "live": "BjbcD72OaI4",
+        "liveTitle": "Moran Mazor - Rak Bishvilo (LIVE) | Israel 🇮🇱 | Second Semi-Final | Eurovision 2013",
+        "mv": "QMyAgBetY4A",
+        "mvTitle": "Moran Mazor - Rak Bishvilo (Israel) Official Video"
+      }
     },
     {
       "country": "al",
@@ -485,7 +669,11 @@
       "status": "SF2",
       "runningOrder": null,
       "semiPlace": 15,
-      "semiPoints": 31
+      "semiPoints": 31,
+      "video": {
+        "live": "3u5Se-vJ6MA",
+        "liveTitle": "Adrian Lulgjuraj & Bledar Sejko - Identitet (Albania) - LIVE - 2013 Semi-Final (2)"
+      }
     },
     {
       "country": "ch",
@@ -499,7 +687,11 @@
       "status": "SF2",
       "runningOrder": null,
       "semiPlace": 13,
-      "semiPoints": 41
+      "semiPoints": 41,
+      "video": {
+        "live": "nH34iARVI-s",
+        "liveTitle": "Takasa - You And Me (LIVE) | Switzerland 🇨🇭 | Second Semi-Final | Eurovision 2013"
+      }
     }
   ]
 }
