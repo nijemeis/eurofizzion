@@ -127,8 +127,13 @@ export function parseFeed(xml: string, feed: Feed, limit = 6): NewsItem[] {
 /* ---------- The bar ---------- */
 
 // Editor picks first (newest first), then feed items by date; no duplicate links.
-export function mergeNews(picks: NewsItem[], fromFeeds: NewsItem[], max = MAX_NEWS): NewsItem[] {
+// Feed items older than maxAgeDays drop out, so a feed that stopped working can't leave old news up for good.
+// Picks stay until the editor removes them.
+export const FEED_MAX_AGE_DAYS = 45;
+export function mergeNews(picks: NewsItem[], fromFeeds: NewsItem[], max = MAX_NEWS, now = Date.now(), maxAgeDays = FEED_MAX_AGE_DAYS): NewsItem[] {
   const byDate = (a: NewsItem, b: NewsItem) => (b.date || '').localeCompare(a.date || '');
+  const cutoff = now - maxAgeDays * 86400_000;
+  fromFeeds = fromFeeds.filter((n) => n.date && Date.parse(n.date) >= cutoff);
   const seen = new Set<string>();
   const out: NewsItem[] = [];
   for (const n of [...picks.slice().sort(byDate), ...fromFeeds.slice().sort(byDate)]) {

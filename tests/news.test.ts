@@ -75,6 +75,13 @@ test('mergeNews puts picks first, sorts by date, removes duplicates and caps the
   const n = (title: string, url: string, date: string): NewsItem => ({ title, url, date, excerpt: '', image: null, source: 's' });
   const picks = [n('old pick', 'https://a/1', '2026-01-01T00:00:00Z'), n('new pick', 'https://a/2', '2026-02-01T00:00:00Z')];
   const feed = [n('dup of pick', 'https://a/2/', '2026-03-01T00:00:00Z'), ...Array.from({ length: 10 }, (_, i) => n('f' + i, 'https://b/' + i, `2026-10-${String(10 + i)}T00:00:00Z`))];
-  const out = mergeNews(picks, feed, 5);
+  const out = mergeNews(picks, feed, 5, Date.parse('2026-10-25T00:00:00Z'));
   assert.deepEqual(out.map((x) => x.title), ['new pick', 'old pick', 'f9', 'f8', 'f7']);
+});
+
+test('mergeNews drops feed items older than the age limit but keeps old picks', () => {
+  const n = (title: string, date: string | null): NewsItem => ({ title, url: 'https://x/' + title, date, excerpt: '', image: null, source: 's' });
+  const now = Date.parse('2026-12-28T00:00:00Z');
+  const out = mergeNews([n('old pick', '2026-01-01T00:00:00Z')], [n('fresh', '2026-12-20T00:00:00Z'), n('stale', '2026-10-01T00:00:00Z'), n('undated', null)], 8, now);
+  assert.deepEqual(out.map((x) => x.title), ['old pick', 'fresh']);
 });
