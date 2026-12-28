@@ -34,7 +34,7 @@
   "leaving": [
     "cz"
   ],
-  "participantsAsOf": "28 October 2026",
+  "participantsAsOf": "28 December 2026",
   "participants": [
     "al",
     "am",
@@ -74,14 +74,28 @@
     "gb"
   ],
   "acts": {
+    "al": {
+      "artist": "Auron Deva and DJ Sardi",
+      "song": "Bashkë"
+    },
+    "ca": {
+      "artist": "Talk"
+    },
     "cy": {
       "artist": "George Perris"
+    },
+    "gb": {
+      "artist": "Kamille"
     }
   },
   "undecided": [
     "is",
-    "si",
-    "es",
     "hu"
+  ],
+  "out": [
+    "es",
+    "si",
+    "nl",
+    "ie"
   ]
 }

@@ -63,6 +63,7 @@ export type Upcoming = {
   debut: string[];
   returning: string[];
   leaving: string[];
+  out?: string[]; // decided not to take part (e.g. a boycott), but weren't in last year's contest
   undecided?: string[]; // still deciding, e.g. by an extended deadline
   participants?: string[]; // country codes on the (provisional) list
   participantsAsOf?: string; // e.g. "28 October 2026"

@@ -12,6 +12,7 @@ const chips = [
   ...up.debut.map((c) => ({ c, label: 'Debut', kind: 'debut' })),
   ...up.returning.map((c) => ({ c, label: 'Returning', kind: 'returning' })),
   ...up.leaving.map((c) => ({ c, label: 'Not returning', kind: 'leaving' })),
+  ...(up.out || []).map((c) => ({ c, label: 'Not taking part', kind: 'leaving' })),
   ...(up.undecided || []).map((c) => ({ c, label: 'Undecided', kind: 'undecided' })),
 ];
 // Every country on the list, alphabetically, with its act once announced.
